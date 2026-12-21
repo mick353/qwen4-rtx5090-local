@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "B:/models/swift-qwen4-35b-a3b/basalt/Swift-Qwen4-35B-A3B-NVFP4.basalt",
+      "alias": "nodraft",
+      "gpu": "0",
+      "max-context": 65536,
+      "max-running": 4
+    }
+  ],
+  "engine": { "spec": 0, "suffix-draft": 0 },
+  "server": { "host": "127.0.0.1", "port": 8099 }
+}
