@@ -1,6 +1,9 @@
 # Qwen4-35B on one RTX 5090 — Basalt NVFP4 setup, switchboard and benchmarks
 
-Scripts and raw results behind the video **"Qwen4 35B + Basalt on one RTX 5090"**.
+Scripts and raw results behind the video **[Qwen4 35B + Basalt on One RTX 5090: Up to 800 tok/s and Smarter](https://youtu.be/O6lQAFuFZ4Y)** on [One GPU Lab](https://www.youtube.com/@OneGPULab).
+
+[![Video thumbnail](media/thumbnail.jpg)](https://youtu.be/O6lQAFuFZ4Y)
+
 Moving the same model (UkisAI's Swift-Qwen4-35B-A3B) from llama.cpp to the [Basalt](https://github.com/jesdga95/basalt) engine in NVFP4 roughly doubled writing speed, sped up reading about 2.5×, and scored higher on our hardest questions.
 
 ## Results (our tests, one PC, Dec 2026)
