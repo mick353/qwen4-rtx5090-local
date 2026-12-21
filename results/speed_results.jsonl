@@ -1,0 +1,48 @@
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 6000, "ttft": 0.28, "tps": 231.7, "wall": 26.2, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 4392, "ttft": 0.17, "tps": 268.0, "wall": 16.6, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 1459, "ttft": 0.17, "tps": 238.0, "wall": 6.3, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 878, "ttft": 0.13, "tps": 210.7, "wall": 4.3, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "long-ctx", "seed": 1, "tokens": 2919, "ttft": 0.4, "tps": 241.2, "wall": 12.5, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 6000, "ttft": 0.14, "tps": 257.2, "wall": 23.5, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 4446, "ttft": 0.13, "tps": 279.9, "wall": 16.0, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 1409, "ttft": 0.13, "tps": 237.9, "wall": 6.1, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 1029, "ttft": 0.12, "tps": 232.4, "wall": 4.5, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "long-ctx", "seed": 2, "tokens": 2717, "ttft": 0.12, "tps": 243.8, "wall": 11.3, "label": "llamacpp-q4km"}
+{"test": "prefill", "rep": 1, "prompt_tokens": 18323, "ttft": 1.49, "tps": 12319.6, "label": "llamacpp-q4km"}
+{"test": "prefill", "rep": 2, "prompt_tokens": 18323, "ttft": 0.22, "tps": 82164.7, "label": "llamacpp-q4km"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 6000, "ttft": 0.07, "tps": 502.6, "wall": 12.0, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 2987, "ttft": 0.08, "tps": 669.8, "wall": 4.5, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 1510, "ttft": 0.08, "tps": 449.9, "wall": 3.4, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 916, "ttft": 0.07, "tps": 370.8, "wall": 2.5, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "long-ctx", "seed": 1, "tokens": 3462, "ttft": 0.42, "tps": 387.1, "wall": 9.4, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 6000, "ttft": 0.09, "tps": 616.3, "wall": 9.8, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 4148, "ttft": 0.08, "tps": 640.2, "wall": 6.6, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 852, "ttft": 0.09, "tps": 396.3, "wall": 2.2, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 786, "ttft": 0.06, "tps": 384.8, "wall": 2.1, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "long-ctx", "seed": 2, "tokens": 2676, "ttft": 0.19, "tps": 392.0, "wall": 7.0, "label": "basalt-nvfp4"}
+{"test": "prefill", "rep": 1, "prompt_tokens": 18323, "ttft": 0.59, "tps": 31238.0, "label": "basalt-nvfp4"}
+{"test": "prefill", "rep": 2, "prompt_tokens": 18323, "ttft": 0.56, "tps": 32929.0, "label": "basalt-nvfp4"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 6000, "ttft": 0.16, "tps": 249.4, "wall": 24.2, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 3042, "ttft": 0.18, "tps": 294.9, "wall": 10.5, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 962, "ttft": 0.14, "tps": 234.5, "wall": 4.2, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 801, "ttft": 0.13, "tps": 222.1, "wall": 3.7, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "long-ctx", "seed": 1, "tokens": 2312, "ttft": 0.44, "tps": 253.6, "wall": 9.6, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 6000, "ttft": 0.15, "tps": 281.6, "wall": 21.5, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 5202, "ttft": 0.16, "tps": 283.9, "wall": 18.5, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 1048, "ttft": 0.15, "tps": 248.4, "wall": 4.4, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 918, "ttft": 0.12, "tps": 233.1, "wall": 4.1, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "long-ctx", "seed": 2, "tokens": 2415, "ttft": 0.13, "tps": 250.7, "wall": 9.8, "label": "llamacpp-abl"}
+{"test": "prefill", "rep": 1, "prompt_tokens": 18323, "ttft": 1.59, "tps": 11527.9, "label": "llamacpp-abl"}
+{"test": "prefill", "rep": 2, "prompt_tokens": 18323, "ttft": 0.25, "tps": 72179.6, "label": "llamacpp-abl"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 6000, "ttft": 0.07, "tps": 671.6, "wall": 9.0, "label": "basalt-abl"}
+{"test": "decode", "kind": "code", "seed": 1, "tokens": 3257, "ttft": 0.07, "tps": 700.9, "wall": 4.7, "label": "basalt-abl"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 1692, "ttft": 0.07, "tps": 568.1, "wall": 3.1, "label": "basalt-abl"}
+{"test": "decode", "kind": "prose", "seed": 1, "tokens": 1268, "ttft": 0.06, "tps": 526.7, "wall": 2.5, "label": "basalt-abl"}
+{"test": "decode", "kind": "long-ctx", "seed": 1, "tokens": 2893, "ttft": 0.26, "tps": 560.2, "wall": 5.4, "label": "basalt-abl"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 5599, "ttft": 0.08, "tps": 690.3, "wall": 8.2, "label": "basalt-abl"}
+{"test": "decode", "kind": "code", "seed": 2, "tokens": 2687, "ttft": 0.07, "tps": 686.6, "wall": 4.0, "label": "basalt-abl"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 860, "ttft": 0.06, "tps": 527.4, "wall": 1.7, "label": "basalt-abl"}
+{"test": "decode", "kind": "prose", "seed": 2, "tokens": 902, "ttft": 0.06, "tps": 497.2, "wall": 1.9, "label": "basalt-abl"}
+{"test": "decode", "kind": "long-ctx", "seed": 2, "tokens": 2519, "ttft": 0.25, "tps": 543.3, "wall": 4.9, "label": "basalt-abl"}
+{"test": "prefill", "rep": 1, "prompt_tokens": 18323, "ttft": 0.85, "tps": 21485.8, "label": "basalt-abl"}
+{"test": "prefill", "rep": 2, "prompt_tokens": 18323, "ttft": 0.85, "tps": 21566.4, "label": "basalt-abl"}

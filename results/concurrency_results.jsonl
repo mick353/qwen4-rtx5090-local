@@ -1,0 +1,8 @@
+{"n": 1, "round": 0, "wall": 6.2, "total_toks": 2500, "agg_tps": 401.1, "per_req_tps": [401.1], "finish": ["length"], "peak_vram_mib": 26141}
+{"n": 1, "round": 1, "wall": 4.6, "total_toks": 2500, "agg_tps": 544.8, "per_req_tps": [544.8], "finish": ["length"], "peak_vram_mib": 26141}
+{"n": 2, "round": 0, "wall": 9.5, "total_toks": 5000, "agg_tps": 527.0, "per_req_tps": [272.0, 263.5], "finish": ["length", "length"], "peak_vram_mib": 26261}
+{"n": 2, "round": 1, "wall": 7.6, "total_toks": 4879, "agg_tps": 640.0, "per_req_tps": [458.9, 327.9], "finish": ["stop", "length"], "peak_vram_mib": 26261}
+{"n": 4, "round": 0, "wall": 12.8, "total_toks": 10000, "agg_tps": 781.0, "per_req_tps": [261.2, 242.6, 239.5, 195.3], "finish": ["length", "length", "length", "length"], "peak_vram_mib": 26441}
+{"n": 4, "round": 1, "wall": 9.5, "total_toks": 9019, "agg_tps": 946.7, "per_req_tps": [397.9, 297.1, 291.2, 262.4], "finish": ["stop", "length", "length", "length"], "peak_vram_mib": 26441}
+{"n": 6, "round": 0, "wall": 14.8, "total_toks": 13664, "agg_tps": 925.2, "per_req_tps": [186.2, 228.2, 217.2, 197.4, 176.0, 169.3], "finish": ["stop", "length", "length", "length", "length", "length"], "peak_vram_mib": 26538}
+{"n": 6, "round": 1, "wall": 12.9, "total_toks": 14128, "agg_tps": 1092.2, "per_req_tps": [311.7, 281.7, 256.5, 220.5, 201.2, 193.3], "finish": ["stop", "length", "length", "length", "length", "length"], "peak_vram_mib": 26538}

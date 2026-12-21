@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "C:/models/Swift-Qwen4-35B-A3B-Abliterated-NVFP4.basalt",
+      "alias": "swift-abl",
+      "gpu": "0",
+      "max-context": 131072,
+      "kv": "int8",
+      "vision": "dynamic",
+      "max-running": 1
+    }
+  ],
+  "engine": { "resident-experts": true, "vram-reserve-mib": 700, "ple-io": "ram" },
+  "server": { "host": "127.0.0.1", "port": 8097 }
+}

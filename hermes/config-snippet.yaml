@@ -1,0 +1,12 @@
+# Hermes Agent (v1.0.6) — point the local provider at the switchboard and set thinking per model.
+# Only the relevant keys are shown; merge them into your own config.yaml.
+
+# under your custom/local provider:
+#   base_url: http://127.0.0.1:8096/v1      # the switchboard (was the llama.cpp router)
+#   model: qwen4-35b-a3b
+
+reasoning_effort: "high"          # global default (cloud models)
+reasoning_overrides:
+  "qwen4-35b-a3b-abliterated": "high"
+  "qwen4-35b-a3b-long": "xhigh"
+  "qwen4-35b-a3b": "xhigh"        # best score in our tests on Basalt
