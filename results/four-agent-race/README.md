@@ -1,5 +1,7 @@
 # Four-agent race (video 2)
 
+Watch it: https://youtu.be/47Rk_vLjADU
+
 One job, four roles sent at the same moment (researcher, builder, tester, writer), all following one short shared spec.
 The job: `gpuwatch`, a small CLI that logs an NVIDIA GPU's power, temperature and VRAM. Script: [`bench/race.py`](../../bench/race.py).
 Measured on one RTX 5090 (32 GB), Ryzen 9 9950X, 64 GB RAM, Windows 11, 22 Dec 2026. Each agent max 12,000 tokens.

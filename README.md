@@ -4,6 +4,8 @@ Scripts and raw results behind the video **[Qwen4 35B + Basalt on One RTX 5090: 
 
 [![Video thumbnail](media/thumbnail.jpg)](https://youtu.be/O6lQAFuFZ4Y)
 
+**Video 2: [4 AI agents at once on one RTX 5090](https://youtu.be/47Rk_vLjADU)**. Scripts and raw runs: [four-agent race](results/four-agent-race/README.md).
+
 Moving the same model (UkisAI's Swift-Qwen4-35B-A3B) from llama.cpp to the [Basalt](https://github.com/jesdga95/basalt) engine in NVFP4 roughly doubled writing speed, sped up reading about 2.5×, and scored higher on our hardest questions.
 
 ## Results (our tests, one PC, Dec 2026)
