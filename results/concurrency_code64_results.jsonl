@@ -1,0 +1,4 @@
+{"n": 1, "wall_s": 3.5, "total_toks": 2048, "agg_tps": 586.2, "mean_per_req_tps": 586.2, "min_per_req_tps": 586.2, "errors": 0, "finish": {"length": 1}, "peak_vram_mib": 30422}
+{"n": 8, "wall_s": 11.5, "total_toks": 15616, "agg_tps": 1357.9, "mean_per_req_tps": 187.4, "min_per_req_tps": 178.1, "errors": 0, "finish": {"length": 7, "stop": 1}, "peak_vram_mib": 30557}
+{"n": 32, "wall_s": 35.4, "total_toks": 61283, "agg_tps": 1729.6, "mean_per_req_tps": 57.3, "min_per_req_tps": 54.0, "errors": 0, "finish": {"length": 24, "stop": 8}, "peak_vram_mib": 31139}
+{"n": 64, "wall_s": 68.7, "total_toks": 126648, "agg_tps": 1844.1, "mean_per_req_tps": 29.8, "min_per_req_tps": 29.0, "errors": 0, "finish": {"length": 54, "stop": 10}, "peak_vram_mib": 31330}
